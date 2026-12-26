@@ -4,6 +4,8 @@ The puzzle: fit 24 lines through one point so that the closest two are as far ap
 
 An arrangement of 24 lines through the origin of **C⁶** with coherence **0.365942012542**. The [Game of Sloanes](https://github.com/gnikylime/GameofSloanes) table lists 0.36998252 for this entry (d = 6, n = 24). Lower is better.
 
+The [article](https://shivanggoria.vercel.app/24-lines/) explains the result, and has a page where you can push six lines apart by hand and check the 24 in your browser.
+
 ![Twenty four dots in a ring, every pair joined by a line](images/cover.png)
 
 ## Checking the result
