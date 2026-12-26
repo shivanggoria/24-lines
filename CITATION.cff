@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this arrangement, please cite it as below."
+title: "24 lines in six complex dimensions, all at the same angle"
+type: dataset
+authors:
+  - given-names: Shivang
+    family-names: Goria
+date-released: 2026-12-27
+repository-code: "https://github.com/shivanggoria/24-lines"
+license: CC-BY-4.0
