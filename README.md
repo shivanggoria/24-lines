@@ -1,8 +1,8 @@
 # 24 lines in six complex dimensions, all at the same angle
 
-The puzzle: fit 24 lines through one point so that the closest two are as far apart as possible. The same problem comes up when signals have to be told apart. This is a better answer than the one in the public table for six complex dimensions.
+The puzzle: fit 24 lines through one point so that the closest two are as far apart as possible. The same problem comes up when signals have to be told apart. Since 29 December 2026 this is the record in the public Game of Sloanes table for six complex dimensions.
 
-An arrangement of 24 lines through the origin of **C⁶** with coherence **0.365942012542**. The [Game of Sloanes](https://github.com/gnikylime/GameofSloanes) table lists 0.36998252 for this entry (d = 6, n = 24). Lower is better.
+An arrangement of 24 lines through the origin of **C⁶** with coherence **0.365942012542**. The [Game of Sloanes](https://github.com/gnikylime/GameofSloanes) table added it on 29 December 2026 as the entry for d = 6, n = 24, credited SGO ([pull request 35](https://github.com/gnikylime/GameofSloanes/pull/35)). Its previous entry was 0.36998252. Lower is better.
 
 The [article](https://shivanggoria.vercel.app/24-lines/) explains the result, and has a page where you can push six lines apart by hand and check the 24 in your browser.
 
@@ -36,7 +36,7 @@ To check any other file in the same format: `python3 verify.py FILE D N`.
 | **This arrangement** | **0.36594201** |
 | [RyanFDing/math-bounds-2026](https://github.com/RyanFDing/math-bounds-2026) | 0.36959000 |
 | [Game of Sloanes, pull request 20](https://github.com/gnikylime/GameofSloanes/pull/20) | 0.36960537 |
-| Game of Sloanes, table | 0.36998252 |
+| Game of Sloanes, previous table entry | 0.36998252 |
 
 Compared on 27 December 2026 with the table, its pull requests 1 to 33, RyanFDing/math-bounds-2026, TheBenMeadows/packing-records, elder-plinius/V3R1T4S (its pull requests included) and loopstudioapp/science.
 
