@@ -71,4 +71,6 @@ Compared on 27 December 2026 with the table, its pull requests 1 to 33, RyanFDin
 
 Shivang Goria. Assisted by AI: Claude, by Anthropic, was used for the search, the checks and the writing.
 
+More projects: [shivanggoria.vercel.app](https://shivanggoria.vercel.app/)
+
 Code is under the MIT licence (`LICENSE`). The files in `data/` and `images/` are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the licence the table uses.
